@@ -10,30 +10,8 @@ import IndustryTalksMedeloopImage from '../Industry_Talks_Medeloop.jpg'
 <p class="Industry_Talks_Medeloop" ><img src={IndustryTalksMedeloopImage}/></p>
 <p>
 
-CREATE Industry Talks series featuring Josh Walonoski, PhD, Co-Founder and Chief Risk and Compliance Officer of Medeloop. We are thrilled to be welcoming Josh to share his insights and expertise with our group.
+The CREATE Industry Talks series featured Josh Walonoski, PhD, Co-Founder and Chief Risk and Compliance Officer of Medeloop. Josh shared his insights and expertise on building secure and reliable AI systems for regulated health data.
 
-
-**Date:** <br/>
-Friday, December 4, 2026 at 10:00 AM
-
-**Location:**<br/>
-Concordia University ER Building, 10th Floor Room 1072, 2155 Rue Guy, Montreal QC H3H 2L9
-*Note this will be a hybrid event, in person and online via Zoom.  All Montreal students are asked to attend in person at Concordia. 
-
-
-
-**Agenda:**<br/>
- **10:00 AM – 10:05 AM     &nbsp;&nbsp;&nbsp;      Welcome and Introductions**<br/>
- **10:05 AM – 10:45 AM     &nbsp;&nbsp;&nbsp;   Keynote Presentation**<br/>
- **10:45 AM – 11:00 AM      &nbsp;&nbsp;&nbsp;       Q&A Session**
-
-
-
-To attend this event, please register via Eventbrite: [https://www.eventbrite.ca/e/create-industry-talks-with-josh-walonoski-co-founder-of-medeloop-tickets-2004818162091?aff=oddtdtcreator](https://www.eventbrite.ca/e/create-industry-talks-with-josh-walonoski-co-founder-of-medeloop-tickets-2004818162091?aff=oddtdtcreator)
-
-**Join the meeting via Zoom:** [https://concordia-ca.zoom.us/j/83744508043?pwd=zziRTBbxzl8aYYkYqb3f51Yba5BnM7.1](https://concordia-ca.zoom.us/j/83744508043?pwd=zziRTBbxzl8aYYkYqb3f51Yba5BnM7.1)<br/>
-**Meeting ID:**  837 4450 8043<br/>
-**Passcode:**  255758<br/>
 
 **Title:**<br/>
 Guardrails Aren't Enough: The Architectural Foundation for Regulated Health Data
