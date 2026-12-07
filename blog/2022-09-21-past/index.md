@@ -16,7 +16,7 @@ position: 2
    
 
 <div class="container2">
-<h4> CREATE SE4AI Industry Talks - December 4, 2026</h4>
+<h4> CREATE SE4AI Industry Talks: Dec 4, 2026</h4>
 <div class="events " style={{ 
     '@media screen and (max-width: 966px)': {
         maxHeight: '100%',
@@ -33,8 +33,7 @@ position: 2
 
 </div>
 <div class="text"> 
-
-The CREATE Industry Talks series featured Josh Walonoski, PhD, Co-Founder and Chief Risk and Compliance Officer of Medeloop. Josh shared his insights and expertise on building secure and reliable AI systems for regulated health data.<a href="/blog/2022/09/21/past/event/CREATE_SE4AI_Industry_Talks_Dec_4th"> <strong>Read More</strong></a>
+This episode of Industry Talks featured Josh Walonoski, PhD, Co-Founder and Chief Risk and Compliance Officer of Medeloop. In his talk "Guardrails Aren't Enough, The Architectural Foundation for Regulated Health Data" Josh shared his insights and expertise on building secure and reliable AI systems for regulated health data.<a href="/blog/2022/09/21/past/event/CREATE_SE4AI_Industry_Talks_Dec_4th"> <strong>Read More</strong></a>
 </div>
 </div> 
  </div>
