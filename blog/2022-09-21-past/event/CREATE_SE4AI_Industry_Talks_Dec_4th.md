@@ -33,5 +33,5 @@ Medeloop traces each of these choices back to a principle that risk and complian
 
 Josh Walonoski, Ph.D. is a life sciences and healthtech leader who works where science, regulation and technology meet. He is Co-Founder and Chief Risk and Compliance Officer of Medeloop, a company with operations in San Francisco, California and Montréal that builds AI agents for research on real-world health data. In that role he oversees AI governance, cybersecurity, legal and regulatory affairs. Since 2008, his career has spanned scientific consulting, regulatory strategy and commercial advisory work for the pharmaceutical, biotechnology and medical device industries, with roles at Innovative Science Solutions, Navigant Consulting and Boreal Strategy Advisors. He holds a Ph.D. in Genetics and Development from Columbia University.
 
-
+The video is now available to view on our [CREATE SE4AI YouTube channel](https://youtu.be/agwVlk0f2Rs)
 </p>
