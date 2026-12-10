@@ -26,7 +26,7 @@ import SamuelRachnaCREATESE4AITraineeTalksImage from './SamuelRachnaCREATESE4AIT
 <div class="manuel_cosentino_n_CMLApjfI_unsplash1"  >
 <img src={SamuelRachnaCREATESE4AITraineeTalksImage}/></div>
 
-<div class="text"> We will be hosting one more Trainee Talks before the end of the semester<br/>
+<div class="text"> We will be hosting one more Trainee Talks before the end of the semester.<br/>
 <strong>When:</strong> Wed. Dec. 16th at 11:00 AM.<a href="/blog/2022/09/21/upcoming/event/CREATE_SE4AI_Trainee_Talks_Dec16th"> <strong>Read More</strong></a>
 </div>
 </div> 
