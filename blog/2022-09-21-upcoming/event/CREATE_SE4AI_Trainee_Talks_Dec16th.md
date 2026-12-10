@@ -11,7 +11,7 @@ import SamuelRachnaCREATESE4AITraineeTalksImage from '../SamuelRachnaCREATESE4AI
   />
 </p>
 
-We will be hosting one more Trainee Talks before the end of the semester
+We will be hosting one more Trainee Talks before the end of the semester.
 
 
 **When:**    Wed. Dec. 16th at 11:00 AM <br/>
@@ -19,7 +19,7 @@ We will be hosting one more Trainee Talks before the end of the semester
            **Meeting ID:** 839 1487 7281<br/>
            **Passcode:** 821242<br/>
 
-This time we will hear from 2 Concordia PhD students, Samuel Abedu and Rachna Raj.  First, Samuel will share his work on "ReviewerLens: Investigating the Effect of Reviewer History on LLM-Based Code Review".  Immediately following, Rachna will present her work on "Towards Supporting Open-Source Library Maintainers with Community-Based Analytics".
+This time we will hear from 2 Concordia PhD students, Samuel Abedu and Rachna Raj.  First, Samuel will share his work on "Can a Code Review Agent Anticipate a Reviewer's Concerns Using Their Review History?".  Immediately following, Rachna will present her work on "Towards Supporting Open-Source Library Maintainers with Community-Based Analytics".
 Each student will speak for 20 minutes, followed by a 10 minute Q&A session.
 
 For more information and to register please click here:  [https://www.eventbrite.ca/e/create-se4ai-trainee-talks-tickets-2004736730527?aff=oddtdtcreator](https://www.eventbrite.ca/e/create-se4ai-trainee-talks-tickets-2004736730527?aff=oddtdtcreator)
