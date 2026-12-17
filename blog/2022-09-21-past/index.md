@@ -12,7 +12,35 @@ position: 2
 # Past Events 
 
 
- import IndustryTalksMedeloopImage from './Industry_Talks_Medeloop.jpg'
+
+import SamuelRachnaCREATESE4AITraineeTalksImage from './SamuelRachnaCREATESE4AITraineeTalks.png'
+   
+
+<div class="container2">
+<h4> CREATE SE4AI Trainee Talks: Dec 16, 2026</h4>
+<div class="events " style={{ 
+    '@media screen and (max-width: 966px)': {
+        maxHeight: '100%',
+        flexWrap: 'wrap',
+        maxWidth: '350px'
+    }
+}}>
+<div class="manuel_cosentino_n_CMLApjfI_unsplash1"  >
+<img src={SamuelRachnaCREATESE4AITraineeTalksImage}/></div>
+
+<div class="text">
+<strong>On Wednesday, December 16th, at 11:00 AM</strong> CREATE SE4AI hosted another Trainee Talks session featuring two Concordia PhD students, Samuel Abedu and Rachna Raj.<a href="/blog/2022/09/21/past/event/CREATE_SE4AI_Trainee_Talks_Dec16th"> <strong>Read More</strong></a>
+</div>
+</div> 
+ </div>
+
+
+
+
+
+
+
+import IndustryTalksMedeloopImage from './Industry_Talks_Medeloop.jpg'
    
 
 <div class="container2">
